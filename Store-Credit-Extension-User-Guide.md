@@ -600,4 +600,4 @@ customer ID.
 
 # Support
 
-If you need further assistance with the Store Credit extension, we can provide commercial support - visit us at [Get John](https://getjohn.co.uk/). Bug reports will be looked at when we can, but we can't promise any timelines. Patches are welcome in the form of pull requests!
+If you need further assistance with the Store Credit extension, we can provide commercial support - visit us at [Get John](https://getjohn.co.uk/). GitHub bug reports will be looked at when we can, but we can't promise any timelines. Patches are welcome in the form of pull requests!
