@@ -4,7 +4,7 @@ Manual adapted to GitHub wiki markup by **Get John Ltd**
 
 This document explains how to install and use the Swarming Technology Store Credit extension on your Magento Store.
 
-**Extension Version**: 2.0.0
+**Extension Version**: 2.0.2
 
 **User Guide Version**: 1.1.1
 
